@@ -1,0 +1,86 @@
+GenericEntity {
+ ID "6B0293D3A4DEC960"
+ components {
+  Persistence "{6B0293D3A4DEC99D}" {
+  }
+  ACM_EquipmentStorageComponent "{6B0293D3A4DEC980}" {
+   Attributes SCR_ItemAttributeCollection "{6B0293D3A4DEC982}" {
+    ItemDisplayName UIInfo "{6B0293D3A4DEC98C}" {
+     Name "ACM_Agelite_Admin"
+     Description "ACM_Agelite_Admin"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293D3A4DEC98F}" {
+    }
+   }
+  }
+  MeshObject "{6B0293D3A4DEC988}" {
+   Object "{BB6F1A3B1D20A776}Assets/Characters/Vests/Attachments/Admin/Agelite_Admin.xob"
+   InheritVisibility 1
+  }
+  RigidBody "{6B0293D3A4DEC98A}" {
+   ModelGeometry 1
+  }
+  SCR_SoundDataComponent "{6B0293D3A4DEC9B4}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{6B0293D3A4DEC9B2}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{6B0293D3A4DEC9BD}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{6B0293D3A4DEC9BF}" {
+     m_sSoundProject "{F62001ED6E9FA253}Sounds/Items/_SharedData/Drop/Items_Drop_Clothes.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{6B0293D3A4DEC9B9}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{6B0293D3A4DEC9B8}" {
+    ItemDisplayName UIInfo "{6B0293D3A4DEC9AC}" {
+     Name "#AR-Item_EquipmentPart_Name"
+     Description "#AR-Item_EquipmentPart_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293D3A4DEC9AE}" {
+     Weight 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6B0293D3A4DEC9A9}" {
+      CameraOrbitAngles -15 15 0
+      CameraDistanceToItem 0.3
+     }
+    }
+   }
+   Priority 6
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{6B0293D3A4DEC9AA}" {
+   AreaType ACM_Front_Admin_Pouch "{6B0293D3FB72D626}" {
+   }
+   WornModel "{BB6F1A3B1D20A776}Assets/Characters/Vests/Attachments/Admin/Agelite_Admin.xob"
+   ItemModel "{BB6F1A3B1D20A776}Assets/Characters/Vests/Attachments/Admin/Agelite_Admin.xob"
+  }
+  ActionsManagerComponent "{6B0293D3A4DEC9D7}" {
+   ActionContexts {
+    UserActionContext "{6B0293D3A4DEC9D6}" {
+     ContextName "default"
+     Position PointInfo "{6B0293D3A4DEC9D3}" {
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{54F0841010A355F2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+   }
+  }
+  RplComponent "{6B0293D3A4DEC9DC}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{6B0293D3A4DEC9D9}" {
+  }
+ }
+}

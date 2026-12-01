@@ -172,9 +172,9 @@ class ACM_AreaRoutingTypes
 
 		// --- Vest panels & placards --------------------------------------------
 		new ACM_AreaRoutingMapping(ACM_Vest_Backpanel, ACM_EAreaFamily.BACKPANEL),
-		new ACM_AreaRoutingMapping(ACM_Vest_Mag_Placard, ACM_EAreaFamily.PLACARD),
+		new ACM_AreaRoutingMapping(ACM_Vest_Placard, ACM_EAreaFamily.PLACARD),
 		new ACM_AreaRoutingMapping(ACM_Vest_Placard_Pouches, ACM_EAreaFamily.PLACARD_POUCHES),
-		new ACM_AreaRoutingMapping(ACM_Vest_Single_Pouches, ACM_EAreaFamily.VEST_SINGLE_POUCHES),
+		new ACM_AreaRoutingMapping(ACM_Vest_Pouches, ACM_EAreaFamily.VEST_SINGLE_POUCHES),
 
 		// --- Vest pouches & accessories ----------------------------------------
 		new ACM_AreaRoutingMapping(ACM_Front_Admin_Pouch, ACM_EAreaFamily.ADMIN_POUCH_FRONT),

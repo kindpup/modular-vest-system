@@ -1,0 +1,86 @@
+GenericEntity {
+ ID "6B0293C3C47F1534"
+ components {
+  Persistence "{6B0293C3C47F153E}" {
+  }
+  ACM_EquipmentStorageComponent "{6B0293C3C47F152D}" {
+   Attributes SCR_ItemAttributeCollection "{6B0293C3C47F152F}" {
+    ItemDisplayName UIInfo "{6B0293C3C47F152E}" {
+     Name "ACM_Ferro_KTAR"
+     Description "ACM_Ferro_KTAR"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293C3C47F1528}" {
+    }
+   }
+  }
+  MeshObject "{6B0293C3C47F152A}" {
+   Object "{892FE11DB560A74E}Assets/Characters/Vests/Attachments/Placards/Ferro_Ktar.xob"
+   InheritVisibility 1
+  }
+  RigidBody "{6B0293C3C47F1557}" {
+   ModelGeometry 1
+  }
+  SCR_SoundDataComponent "{6B0293C3C47F1556}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{6B0293C3C47F155C}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{6B0293C3C47F155F}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{6B0293C3C47F155E}" {
+     m_sSoundProject "{F62001ED6E9FA253}Sounds/Items/_SharedData/Drop/Items_Drop_Clothes.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{6B0293C3C47F1559}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{6B0293C3C47F1558}" {
+    ItemDisplayName UIInfo "{6B0293C3C47F1543}" {
+     Name "#AR-Item_EquipmentPart_Name"
+     Description "#AR-Item_EquipmentPart_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293C3C47F1542}" {
+     Weight 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6B0293C3C47F154C}" {
+      CameraOrbitAngles -15 15 0
+      CameraDistanceToItem 0.3
+     }
+    }
+   }
+   Priority 6
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{6B0293C3C47F154E}" {
+   AreaType ACM_Vest_Placard "{6B0293C3C47F1549}" {
+   }
+   WornModel "{892FE11DB560A74E}Assets/Characters/Vests/Attachments/Placards/Ferro_Ktar.xob"
+   ItemModel "{892FE11DB560A74E}Assets/Characters/Vests/Attachments/Placards/Ferro_Ktar.xob"
+  }
+  ActionsManagerComponent "{6B0293C3C47F154B}" {
+   ActionContexts {
+    UserActionContext "{6B0293C3C47F1575}" {
+     ContextName "default"
+     Position PointInfo "{6B0293C3C47F1574}" {
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{54F0841010A355F2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+   }
+  }
+  RplComponent "{6B0293C3C47F1571}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{6B0293C3C47F1570}" {
+  }
+ }
+}

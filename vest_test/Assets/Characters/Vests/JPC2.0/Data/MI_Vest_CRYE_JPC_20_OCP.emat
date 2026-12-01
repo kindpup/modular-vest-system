@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{E07F696126AF8311}Assets/Characters/Vests/JPC2.0/Data/Vest_CRYE_JPC_20_Coyote_BaseColor.edds"
+ NMOMap "{2B66E7C6F4491115}Assets/Characters/Vests/JPC2.0/Data/Vest_CRYE_JPC_20_OCP_DirectX_Normal.edds"
+}

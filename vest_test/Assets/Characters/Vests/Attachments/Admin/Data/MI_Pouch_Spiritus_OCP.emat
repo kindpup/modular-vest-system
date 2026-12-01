@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{12BBA4DFFDAEF836}Assets/Characters/Vests/Attachments/Admin/Data/Pouch_Spiritus_Coyote_BaseColor.edds"
+ NMOMap "{1DA89D1E44FA069D}Assets/Characters/Vests/Attachments/Admin/Data/Pouch_Spiritus_OCP_DirectX_Normal.edds"
+}

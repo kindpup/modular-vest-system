@@ -1,0 +1,87 @@
+GameEntity : "{CCE569C5F2D46E3D}Prefabs/Characters/Vests/Vest_PASGT/Vest_PASGT_base.et" {
+ ID "50D8C49B3558F152"
+ components {
+  ACM_ClothNodeStorageComponent "{6B0287A74A566A7A}" {
+   Attributes SCR_ItemAttributeCollection "{6B0287A7481FBF9C}" {
+    ItemDisplayName UIInfo "{6B0287A74C01E2EF}" {
+     Name "ACM_JPC2.0"
+     Description "ACM_JPC2.0"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0287A74D188C07}" {
+    }
+   }
+  }
+  InventoryItemComponent "{5DF2CE902E1EB161}" {
+   Enabled 0
+  }
+  MeshObject "{5312D798A817A294}" {
+   Object "{CEDB90A278EE5B16}Assets/Characters/Vests/JPC2.0/JPC2.0.xob"
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo Placard {
+     PivotID "Spine5"
+     Offset 0 0.0818 0.1837
+     Angles -6.3498 0 0
+     MergePhysics 1
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Vest_Placard "{6B02899313EA170F}" {
+     }
+    }
+    LoadoutSlotInfo Admin {
+     PivotID "Spine5"
+     Offset 0.0003 0.0567 0.2321
+     Angles 0 4.2877 0
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Front_Admin_Pouch "{6B0293D6EF91F5E1}" {
+     }
+    }
+    LoadoutSlotInfo Pouch_L_1 {
+     PivotID "Spine5"
+     Offset -0.168 0.0536 0.0959
+     Angles -5.1724 -82.1328 0
+     MergePhysics 1
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Vest_Pouches "{6B0293C8D5EB16DA}" {
+     }
+    }
+    LoadoutSlotInfo Pouch_2_L {
+     PivotID "Spine5"
+     Offset -0.1977 0.0478 0.0138
+     Angles -10.8844 -84.5078 -0.3159
+     MergePhysics 1
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Vest_Pouches "{6B0293D765E5C8FC}" {
+     }
+    }
+    LoadoutSlotInfo Pouch_1_R {
+     PivotID "Spine5"
+     Offset 0.1654 0.0516 0.1063
+     Angles -11.9955 55.9841 0
+     MergePhysics 1
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Vest_Pouches "{6B0293D601009F24}" {
+     }
+    }
+    LoadoutSlotInfo Pouch_2_R {
+     PivotID "Spine5"
+     Offset 0.189 0.0494 0.0241
+     Angles -11.9955 55.9841 0
+     MergePhysics 1
+     DisablePhysicsInteraction 1
+     DeactivatePhysicsOnAtaching 1
+     AreaType ACM_Vest_Pouches "{6B0293D6920FC0B0}" {
+     }
+    }
+   }
+   WornModel "{CEDB90A278EE5B16}Assets/Characters/Vests/JPC2.0/JPC2.0.xob"
+   ItemModel "{CEDB90A278EE5B16}Assets/Characters/Vests/JPC2.0/JPC2.0.xob"
+   DeflatedModel "{CEDB90A278EE5B16}Assets/Characters/Vests/JPC2.0/JPC2.0.xob"
+  }
+ }
+}

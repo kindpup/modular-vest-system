@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{1FAE440846ACA2C8}Assets/Characters/Vests/Attachments/Placards/Data/Pouch_CRYE_AVS_Coyote_BaseColor.edds"
+ NMOMap "{759B4DA85CF2B531}Assets/Characters/Vests/Attachments/Placards/Data/Pouch_CRYE_AVS_OCP_DirectX_Normal.edds"
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0B551CC43664AD45}Assets/Characters/Vests/JPC2.0/Data/MI_Vest_CRYE_JPC_20_OCP.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

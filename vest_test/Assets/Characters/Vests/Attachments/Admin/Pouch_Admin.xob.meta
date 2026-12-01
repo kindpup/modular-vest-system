@@ -1,0 +1,44 @@
+MetaFileClass {
+ Name "{BD0F8D36161B1C9F}Assets/Characters/Vests/Attachments/Admin/Pouch_Admin.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   Rotate 0 180 0
+   MaterialAssigns {
+    MaterialAssignClass "{6B0293D393EBDD20}" {
+     SourceMaterial "MI_Pouch_Spiritus_OCP"
+     AssignedMaterial "{B398DC5A3B823950}Assets/Characters/Vests/Attachments/Admin/Data/MI_Pouch_Spiritus_OCP.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Vest_CRYE_JPC20_TL_Pouch_SS_L {
+    }
+   }
+   Common TXOCommonClass "{6B0293D393C7C56A}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.0.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6B0293D393C73A12}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6B0293D393C73A20}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6B0293D393C73A43}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6B0293D393C73A67}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6B0293D393C73AFC}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

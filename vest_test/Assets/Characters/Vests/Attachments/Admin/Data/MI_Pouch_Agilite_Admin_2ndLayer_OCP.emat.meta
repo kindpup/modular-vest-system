@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3BF896E2154E1A42}Assets/Characters/Vests/Attachments/Admin/Data/MI_Pouch_Agilite_Admin_2ndLayer_OCP.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

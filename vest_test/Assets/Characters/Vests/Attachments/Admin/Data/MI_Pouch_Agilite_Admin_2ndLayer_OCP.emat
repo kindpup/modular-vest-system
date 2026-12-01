@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{C6D120B0250113FF}Assets/Characters/Vests/Attachments/Admin/Data/Pouch_Agilite_Admin_2ndLayer_Coyote_BaseColor.edds"
+ NMOMap "{AED7F4332CCF1141}Assets/Characters/Vests/Attachments/Admin/Data/Pouch_Agilite_Admin_2ndLayer_OCP_DirectX_Normal.edds"
+}

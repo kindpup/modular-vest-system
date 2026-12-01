@@ -1,0 +1,87 @@
+GenericEntity {
+ ID "6B0293CB663A60FD"
+ components {
+  Persistence "{6B0293CB663A60E4}" {
+  }
+  ACM_EquipmentStorageComponent "{6B0293CB663A60E8}" {
+   Attributes SCR_ItemAttributeCollection "{6B0293CB663A60EA}" {
+    ItemDisplayName UIInfo "{6B0293CB663A6114}" {
+     Name "ACM_SpudPouch_Open"
+     Description "ACM_SpudPouch_Open"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293CB663A6116}" {
+    }
+   }
+  }
+  MeshObject "{6B0293CB663A6110}" {
+   Object "{C7ACDBCA610FEBC6}Assets/Characters/Vests/Attachments/Pouches/SingleSpudOpen.xob"
+   InheritVisibility 1
+  }
+  RigidBody "{6B0293CB663A611D}" {
+   ModelGeometry 1
+  }
+  SCR_SoundDataComponent "{6B0293CB663A6119}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{6B0293CB663A6105}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{6B0293CB663A6104}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{6B0293CB663A6106}" {
+     m_sSoundProject "{F62001ED6E9FA253}Sounds/Items/_SharedData/Drop/Items_Drop_Clothes.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{6B0293CB663A6101}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{6B0293CB663A6103}" {
+    ItemDisplayName UIInfo "{6B0293CB663A610A}" {
+     Name "#AR-Item_EquipmentPart_Name"
+     Description "#AR-Item_EquipmentPart_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0293CB663A6135}" {
+     Weight 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6B0293CB663A6136}" {
+      CameraOrbitAngles -15 15 0
+      CameraDistanceToItem 0.3
+     }
+    }
+   }
+   Priority 6
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{6B0293CB663A6130}" {
+   AreaType ACM_Vest_Pouches "{6B0293CB663A6133}" {
+   }
+   WornModel "{C7ACDBCA610FEBC6}Assets/Characters/Vests/Attachments/Pouches/SingleSpudOpen.xob"
+   ItemModel "{C7ACDBCA610FEBC6}Assets/Characters/Vests/Attachments/Pouches/SingleSpudOpen.xob"
+   DeflatedModel "{C7ACDBCA610FEBC6}Assets/Characters/Vests/Attachments/Pouches/SingleSpudOpen.xob"
+  }
+  ActionsManagerComponent "{6B0293CB663A613D}" {
+   ActionContexts {
+    UserActionContext "{6B0293CB663A613F}" {
+     ContextName "default"
+     Position PointInfo "{6B0293CB663A613E}" {
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{54F0841010A355F2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+   }
+  }
+  RplComponent "{6B0293CB663A6125}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{6B0293CB663A6127}" {
+  }
+ }
+}

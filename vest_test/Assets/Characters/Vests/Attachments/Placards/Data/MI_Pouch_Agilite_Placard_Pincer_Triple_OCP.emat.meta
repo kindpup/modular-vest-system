@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2244EF98FFA795A0}Assets/Characters/Vests/Attachments/Placards/Data/MI_Pouch_Agilite_Placard_Pincer_Triple_OCP.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

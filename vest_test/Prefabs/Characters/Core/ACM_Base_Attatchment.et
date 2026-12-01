@@ -1,0 +1,86 @@
+GenericEntity {
+ ID "6B027EDB0FF7CDBF"
+ components {
+  Persistence "{6B027EDB0FF7372D}" {
+  }
+  ACM_EquipmentStorageComponent "{6B02899108C81234}" {
+   Attributes SCR_ItemAttributeCollection "{6B028991091F2E5F}" {
+    ItemDisplayName UIInfo "{6B0289910E4711DF}" {
+     Name "ACM_Triple_5.56_Placard_Open"
+     Description "ACM_Triple_5.56_Placard_Open"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B0289910FE84AC7}" {
+    }
+   }
+  }
+  MeshObject "{6B027EDB0FF73773}" {
+   Object "{0407B0D1C9D7513B}Assets/Characters/Vests/Attachments/Placards/PlacardV1.xob"
+   InheritVisibility 1
+  }
+  RigidBody "{6B027EDB0FF73764}" {
+   ModelGeometry 1
+  }
+  SCR_SoundDataComponent "{6B027EDB0FF7376F}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{6B027EDB0FF7379D}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{6B027EDB0FF7379B}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{6B027EDB0FF73784}" {
+     m_sSoundProject "{F62001ED6E9FA253}Sounds/Items/_SharedData/Drop/Items_Drop_Clothes.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{6B027EDB0FF7378D}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{6B027EDB0FF7378B}" {
+    ItemDisplayName UIInfo "{6B027EDB0FF737B0}" {
+     Name "#AR-Item_EquipmentPart_Name"
+     Description "#AR-Item_EquipmentPart_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6B027EDB0FF737B9}" {
+     Weight 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6B027EDB0FF737A1}" {
+      CameraOrbitAngles -15 15 0
+      CameraDistanceToItem 0.3
+     }
+    }
+   }
+   Priority 6
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{6B02899122A6C089}" {
+   AreaType ACM_Vest_Placard "{6B02899185E7D05B}" {
+   }
+   WornModel "{0407B0D1C9D7513B}Assets/Characters/Vests/Attachments/Placards/PlacardV1.xob"
+   ItemModel "{0407B0D1C9D7513B}Assets/Characters/Vests/Attachments/Placards/PlacardV1.xob"
+  }
+  ActionsManagerComponent "{6B027EDB0FF737AF}" {
+   ActionContexts {
+    UserActionContext "{6B027EDB0FF737F5}" {
+     ContextName "default"
+     Position PointInfo "{6B027EDB0FF737F1}" {
+     }
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{54F0841010A355F2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+   }
+  }
+  RplComponent "{6B027EDB0FF737F9}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{6B027EDB0FF737E6}" {
+  }
+ }
+}
